@@ -1,0 +1,14 @@
+# Qt build files
+build/
+build-*/
+
+# Qt Creator
+*.user
+*.pro.user
+.qtcreator/
+
+# C++ compiled files
+*.o
+*.obj
+*.exe
+*.dll
